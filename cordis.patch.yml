@@ -1,0 +1,12 @@
+# The Tavily search bundle: pin the web seam's search provider to `tavily`
+# (keeping the shipped fetch provider), then mount the row that registers it.
+# The web row is replaced whole, so `fetchProvider: http` is restated here.
+- id: web
+  name: '@deepseek-ai/dsh-web'
+  config:
+    fetchProvider: http
+    searchProvider: tavily
+
+- insert:
+    - id: tavily-search
+      name: '@local/dsh-tavily-search'

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Tavily search",
+    "description": "Serves web_search through the Tavily Search API. Open Plugins → Installed plugins → Tavily search → Configure Tavily search to keep several API keys and read each key's remaining plan quota. Keys live in the DSH credential store and searches rotate across them, skipping a key that ran out of quota or failed authentication. Enabling this bundle pins the web search provider to tavily; turning it off leaves that pin pointing at a missing provider, so pick another provider under Plugins → Built-in plugin settings → Web search and fetch first. Every search is billed against the Tavily plan of the key that served it."
+  }
+}
