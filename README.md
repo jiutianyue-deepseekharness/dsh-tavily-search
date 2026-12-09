@@ -2,6 +2,26 @@
 
 用 Tavily 搜索 API 为 DSH 的 `web_search` 提供搜索结果，并附带一个可在 Web GUI 中打开的密钥管理页面。
 
+## 安装
+
+### 从 GitHub 安装
+
+在 DSH Web GUI 打开 **插件（Plugins）→ 添加插件（Add plugin）**，粘贴仓库地址：
+
+```
+https://github.com/jiutianyue-deepseekharness/dsh-tavily-search
+```
+
+也可以填包名或本地目录路径。装好后在插件页确认「Tavily 搜索」这一行是启用状态。
+
+### 装完先填自己的 key
+
+本插件**不附带任何密钥**，装完必须填入你自己的 Tavily API 密钥，否则每次 `web_search` 都会返回一条「到配置页添加密钥」的错误：
+
+**插件（Plugins）→ Tavily 搜索 → 「配置 Tavily 搜索」→ 填 key → 添加**
+
+密钥在 <https://app.tavily.com> 的 API Keys 页面获取。填好后点「测试搜索」可以确认 key 可用、网络通畅（每测一次计费一次）。
+
 ## 页面位置
 
 **插件（Plugins）→ 已安装插件（Installed plugins）→ Tavily 搜索 → 「配置 Tavily 搜索」**。

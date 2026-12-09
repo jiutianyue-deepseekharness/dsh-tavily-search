@@ -7,7 +7,7 @@
  * the companion settings page uses to list, add, and remove keys and to read
  * each key's remaining plan quota.
  *
- * @module @local/dsh-tavily-search
+ * @module @jiutianyue-deepseekharness/dsh-tavily-search
  */
 
 import { randomUUID } from 'node:crypto'

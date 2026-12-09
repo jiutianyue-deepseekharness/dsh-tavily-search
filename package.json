@@ -1,7 +1,6 @@
 {
-  "name": "@local/dsh-tavily-search",
+  "name": "@jiutianyue-deepseekharness/dsh-tavily-search",
   "version": "1.0.0",
-  "private": true,
   "description": "Tavily web search provider for DSH with a multi-key pool and a quota page",
   "type": "module",
   "main": "index.js",
@@ -19,6 +18,27 @@
     "icon.svg",
     "README.md"
   ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "tavily",
+    "web-search",
+    "search-provider"
+  ],
+  "license": "MIT",
+  "author": "jiutianyue",
+  "homepage": "https://github.com/jiutianyue-deepseekharness/dsh-tavily-search#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jiutianyue-deepseekharness/dsh-tavily-search.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jiutianyue-deepseekharness/dsh-tavily-search/issues"
+  },
+  "engines": {
+    "dsh": ">=0.2.1"
+  },
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"

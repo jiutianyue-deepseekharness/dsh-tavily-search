@@ -1,11 +1,11 @@
 window.__ModuleLoader__.load({
-  id: '@local/dsh-tavily-search',
+  id: '@jiutianyue-deepseekharness/dsh-tavily-search',
   factory(require) {
     const React = require('react');
     const h = React.createElement;
 
     const NS = 'tavilySearch';
-    const PACKAGE_NAME = '@local/dsh-tavily-search';
+    const PACKAGE_NAME = '@jiutianyue-deepseekharness/dsh-tavily-search';
     const ROW_ID = 'tavily-search';
     // Sidebar entry and its main-column page share this id.
     const PANEL_ID = 'tavily-search';

@@ -9,4 +9,4 @@
 
 - insert:
     - id: tavily-search
-      name: '@local/dsh-tavily-search'
+      name: '@jiutianyue-deepseekharness/dsh-tavily-search'
